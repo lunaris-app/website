@@ -39,6 +39,8 @@ Windows and Linux.
 - **Settings**: language (English, Spanish, French, Indonesian, Japanese, Korean or
   Simplified Chinese), themes, reading mode, page fit, novel typography, keyboard shortcuts,
   and [backup, restore and export](/docs/backup/).
+- **Reader apps**: read your downloads on an e-reader or phone in KOReader, Panels or
+  another app [over OPDS](/docs/opds/).
 
 Lunaris doesn't host or include any content. Titles come from extensions you install,
 which read from third-party sites.
