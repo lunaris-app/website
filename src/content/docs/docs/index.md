@@ -15,8 +15,9 @@ Windows and Linux.
 
 - **Library**: your titles, split into Comics and Light Novels, with
   categories such as Reading, Plan to read and Completed, which also show in the
-  sidebar. Sort and filter them, or select several to move to a category or another
-  source at once. Lunaris warns you before adding a series that's already there.
+  sidebar. Sort and filter them, by publication status or source among others, or select
+  several to move to a category or another source at once. Lunaris warns you before adding
+  a series that's already there.
 - **Updates**: new chapters for titles in your library. Lunaris can check in the
   background and queue new chapters for download.
 - **History**: what you read, grouped by day, with your reading time and chapters read.
@@ -30,10 +31,11 @@ Windows and Linux.
   scrolling, with the view set for all titles or just one, and go full screen. `[` and `]`
   go to the previous and next chapter. The view panel can crop page borders, scroll on its
   own and add a warm tint for night reading. Right-click a page to save or copy it.
-  Light novels can be read aloud. Turn on incognito (**Ctrl/Cmd+Shift+N**) to read without
-  saving history.
-- **Title page**: keep your own notes on a title, and when a source lists chapters from
-  several scanlation groups, hide the ones you don't want.
+  Bookmark a page with **B**, the bookmark button in the header or the right-click menu; in
+  light novels the bookmark marks the chapter. Light novels can be read aloud. Turn on
+  incognito (**Ctrl/Cmd+Shift+N**) to read without saving history; bookmarks still work.
+- **Title page**: keep your own notes on a title, jump back to its bookmarks, and when a
+  source lists chapters from several scanlation groups, hide the ones you don't want.
 - **Tracking**: sign in to AniList, MyAnimeList or MangaUpdates in **Settings > Tracking**,
   then use **Track** on a title's page. Chapters you finish update your progress there.
 - **Settings**: language (English, Spanish, French, Indonesian, Japanese, Korean or
